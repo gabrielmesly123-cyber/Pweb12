@@ -208,6 +208,9 @@ Dashboard menampilkan ringkasan data:
 - Pengumuman terbaru
 - Tautan akses cepat
 
+<img width="2880" height="1238" alt="image" src="https://github.com/user-attachments/assets/8a588185-3698-47a1-b606-9d8d40bf352e" />
+
+
 ### 7.4 Manajemen Cabang
 
 Admin Pusat dapat menambah dan mengelola data cabang, meliputi:
